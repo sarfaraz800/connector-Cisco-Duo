@@ -1,4 +1,4 @@
-# Cisco Duo Connector (Team 8)
+# Cisco Duo Connector
 
 ## Overview
 
